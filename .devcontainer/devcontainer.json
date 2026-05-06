@@ -1,0 +1,15 @@
+{
+    "name": "html-js-css-demo",
+    "build": {
+        "dockerfile": "../Dockerfile",
+        "context": ".."
+    },
+    "forwardPorts": [
+        8080
+    ],
+    "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+    },
+    "extensions": [],
+    "remoteUser": "root"
+}

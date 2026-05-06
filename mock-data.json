@@ -1,0 +1,602 @@
+[
+    {
+        "id": 1,
+        "title": "Cadastro de clientes corporativos",
+        "type": "base de dados",
+        "department": "TI"
+    },
+    {
+        "id": 2,
+        "title": "Sistema de gestão de vendas",
+        "type": "base de dados",
+        "department": "Comercial"
+    },
+    {
+        "id": 3,
+        "title": "Registro de fornecedores ativos",
+        "type": "base de dados",
+        "department": "Suprimentos"
+    },
+    {
+        "id": 4,
+        "title": "Base de contratos jurídicos",
+        "type": "base de dados",
+        "department": "Jurídico"
+    },
+    {
+        "id": 5,
+        "title": "Controle de estoque central",
+        "type": "base de dados",
+        "department": "Logística"
+    },
+    {
+        "id": 6,
+        "title": "Cadastro de produtos digitais",
+        "type": "base de dados",
+        "department": "TI"
+    },
+    {
+        "id": 7,
+        "title": "Base de colaboradores",
+        "type": "base de dados",
+        "department": "RH"
+    },
+    {
+        "id": 8,
+        "title": "Sistema de chamados técnicos",
+        "type": "base de dados",
+        "department": "Suporte"
+    },
+    {
+        "id": 9,
+        "title": "Base de parceiros comerciais",
+        "type": "base de dados",
+        "department": "Parcerias"
+    },
+    {
+        "id": 10,
+        "title": "Controle financeiro mensal",
+        "type": "base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 11,
+        "title": "Cadastro de ativos patrimoniais",
+        "type": "base de dados",
+        "department": "Administrativo"
+    },
+    {
+        "id": 12,
+        "title": "Sistema de monitoramento de KPIs",
+        "type": "base de dados",
+        "department": "Estratégia"
+    },
+    {
+        "id": 13,
+        "title": "Registro de auditorias internas",
+        "type": "base de dados",
+        "department": "Compliance"
+    },
+    {
+        "id": 14,
+        "title": "Base de dados de clientes inativos",
+        "type": "base de dados",
+        "department": "Marketing"
+    },
+    {
+        "id": 15,
+        "title": "Sistema de gestão de projetos",
+        "type": "base de dados",
+        "department": "PMO"
+    },
+    {
+        "id": 16,
+        "title": "Controle de acessos internos",
+        "type": "base de dados",
+        "department": "Segurança"
+    },
+    {
+        "id": 17,
+        "title": "Base de indicadores operacionais",
+        "type": "base de dados",
+        "department": "Operações"
+    },
+    {
+        "id": 18,
+        "title": "Cadastro de unidades regionais",
+        "type": "base de dados",
+        "department": "Administrativo"
+    },
+    {
+        "id": 19,
+        "title": "Sistema de faturamento",
+        "type": "base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 20,
+        "title": "Base de dados de treinamentos",
+        "type": "base de dados",
+        "department": "RH"
+    },
+    {
+        "id": 21,
+        "title": "Registro de incidentes técnicos",
+        "type": "base de dados",
+        "department": "TI"
+    },
+    {
+        "id": 22,
+        "title": "Base de dados de clientes premium",
+        "type": "base de dados",
+        "department": "Comercial"
+    },
+    {
+        "id": 23,
+        "title": "Controle de ordens de serviço",
+        "type": "base de dados",
+        "department": "Operações"
+    },
+    {
+        "id": 24,
+        "title": "Sistema de gestão de contratos",
+        "type": "base de dados",
+        "department": "Jurídico"
+    },
+    {
+        "id": 25,
+        "title": "Base de dados de campanhas",
+        "type": "base de dados",
+        "department": "Marketing"
+    },
+    {
+        "id": 26,
+        "title": "Cadastro de fornecedores homologados",
+        "type": "base de dados",
+        "department": "Suprimentos"
+    },
+    {
+        "id": 27,
+        "title": "Sistema de inventário de TI",
+        "type": "base de dados",
+        "department": "TI"
+    },
+    {
+        "id": 28,
+        "title": "Base de dados de logística reversa",
+        "type": "base de dados",
+        "department": "Logística"
+    },
+    {
+        "id": 29,
+        "title": "Controle de metas comerciais",
+        "type": "base de dados",
+        "department": "Comercial"
+    },
+    {
+        "id": 30,
+        "title": "Base de registros fiscais",
+        "type": "base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 31,
+        "title": "Sistema de acompanhamento de projetos",
+        "type": "base de dados",
+        "department": "PMO"
+    },
+    {
+        "id": 32,
+        "title": "Base de dados de compliance",
+        "type": "base de dados",
+        "department": "Compliance"
+    },
+    {
+        "id": 33,
+        "title": "Cadastro de clientes pessoa física",
+        "type": "base de dados",
+        "department": "Comercial"
+    },
+    {
+        "id": 34,
+        "title": "Controle de produção",
+        "type": "base de dados",
+        "department": "Operações"
+    },
+    {
+        "id": 35,
+        "title": "Sistema de gestão de ativos",
+        "type": "base de dados",
+        "department": "Administrativo"
+    },
+    {
+        "id": 36,
+        "title": "Base de dados de fornecedores internacionais",
+        "type": "base de dados",
+        "department": "Suprimentos"
+    },
+    {
+        "id": 37,
+        "title": "Cadastro de usuários do sistema",
+        "type": "base de dados",
+        "department": "TI"
+    },
+    {
+        "id": 38,
+        "title": "Controle de fluxo de caixa",
+        "type": "base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 39,
+        "title": "Base de dados de indicadores de RH",
+        "type": "base de dados",
+        "department": "RH"
+    },
+    {
+        "id": 40,
+        "title": "Sistema de gestão documental",
+        "type": "base de dados",
+        "department": "Administrativo"
+    },
+    {
+        "id": 41,
+        "title": "Base de dados de clientes inadimplentes",
+        "type": "base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 42,
+        "title": "Cadastro de contratos de serviços",
+        "type": "base de dados",
+        "department": "Jurídico"
+    },
+    {
+        "id": 43,
+        "title": "Controle de entregas",
+        "type": "base de dados",
+        "department": "Logística"
+    },
+    {
+        "id": 44,
+        "title": "Sistema de gestão de fornecedores",
+        "type": "base de dados",
+        "department": "Suprimentos"
+    },
+    {
+        "id": 45,
+        "title": "Base de dados de suporte técnico",
+        "type": "base de dados",
+        "department": "Suporte"
+    },
+    {
+        "id": 46,
+        "title": "Cadastro de campanhas digitais",
+        "type": "base de dados",
+        "department": "Marketing"
+    },
+    {
+        "id": 47,
+        "title": "Controle de indicadores financeiros",
+        "type": "base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 48,
+        "title": "Sistema de registro de vendas online",
+        "type": "base de dados",
+        "department": "Comercial"
+    },
+    {
+        "id": 49,
+        "title": "Base de dados de auditorias externas",
+        "type": "base de dados",
+        "department": "Compliance"
+    },
+    {
+        "id": 50,
+        "title": "Cadastro de projetos estratégicos",
+        "type": "base de dados",
+        "department": "Estratégia"
+    },
+    {
+        "id": 51,
+        "title": "Controle de acessos físicos",
+        "type": "base de dados",
+        "department": "Segurança"
+    },
+    {
+        "id": 52,
+        "title": "Base de dados de logística interna",
+        "type": "base de dados",
+        "department": "Logística"
+    },
+    {
+        "id": 53,
+        "title": "Sistema de gestão de RH",
+        "type": "base de dados",
+        "department": "RH"
+    },
+    {
+        "id": 54,
+        "title": "Cadastro de processos internos",
+        "type": "base de dados",
+        "department": "Operações"
+    },
+    {
+        "id": 55,
+        "title": "Base de dados de indicadores de marketing",
+        "type": "base de dados",
+        "department": "Marketing"
+    },
+    {
+        "id": 56,
+        "title": "Controle de compliance regulatório",
+        "type": "base de dados",
+        "department": "Compliance"
+    },
+    {
+        "id": 57,
+        "title": "Sistema de faturamento recorrente",
+        "type": "base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 58,
+        "title": "Cadastro de fornecedores locais",
+        "type": "base de dados",
+        "department": "Suprimentos"
+    },
+    {
+        "id": 59,
+        "title": "Base de dados de contratos ativos",
+        "type": "base de dados",
+        "department": "Jurídico"
+    },
+    {
+        "id": 60,
+        "title": "Controle de indicadores operacionais",
+        "type": "base de dados",
+        "department": "Operações"
+    },
+    {
+        "id": 61,
+        "title": "Sistema de registro de clientes",
+        "type": "base de dados",
+        "department": "Comercial"
+    },
+    {
+        "id": 62,
+        "title": "Base de dados de ativos digitais",
+        "type": "base de dados",
+        "department": "TI"
+    },
+    {
+        "id": 63,
+        "title": "Cadastro de colaboradores terceirizados",
+        "type": "base de dados",
+        "department": "RH"
+    },
+    {
+        "id": 64,
+        "title": "Controle de contratos vigentes",
+        "type": "base de dados",
+        "department": "Jurídico"
+    },
+    {
+        "id": 65,
+        "title": "Base de dados de logística externa",
+        "type": "base de dados",
+        "department": "Logística"
+    },
+    {
+        "id": 66,
+        "title": "Sistema de acompanhamento financeiro",
+        "type": "base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 67,
+        "title": "Cadastro de indicadores estratégicos",
+        "type": "base de dados",
+        "department": "Estratégia"
+    },
+    {
+        "id": 68,
+        "title": "Base de dados de campanhas offline",
+        "type": "base de dados",
+        "department": "Marketing"
+    },
+    {
+        "id": 69,
+        "title": "Controle de chamados internos",
+        "type": "base de dados",
+        "department": "Suporte"
+    },
+    {
+        "id": 70,
+        "title": "Sistema de gestão de operações",
+        "type": "base de dados",
+        "department": "Operações"
+    },
+    {
+        "id": 71,
+        "title": "Pesquisa de satisfação de clientes",
+        "type": "captação de informações",
+        "department": "Marketing"
+    },
+    {
+        "id": 72,
+        "title": "Levantamento de clima organizacional",
+        "type": "captação de informações",
+        "department": "RH"
+    },
+    {
+        "id": 73,
+        "title": "Análise de mercado concorrente",
+        "type": "captação de informações",
+        "department": "Estratégia"
+    },
+    {
+        "id": 74,
+        "title": "Coleta de feedback de usuários",
+        "type": "captação de informações",
+        "department": "Produto"
+    },
+    {
+        "id": 75,
+        "title": "Pesquisa de tendências tecnológicas",
+        "type": "captação de informações",
+        "department": "TI"
+    },
+    {
+        "id": 76,
+        "title": "Levantamento de necessidades internas",
+        "type": "captação de informações",
+        "department": "Administrativo"
+    },
+    {
+        "id": 77,
+        "title": "Análise de comportamento do consumidor",
+        "type": "captação de informações",
+        "department": "Marketing"
+    },
+    {
+        "id": 78,
+        "title": "Pesquisa de satisfação de colaboradores",
+        "type": "captação de informações",
+        "department": "RH"
+    },
+    {
+        "id": 79,
+        "title": "Coleta de dados de campo logístico",
+        "type": "captação de informações",
+        "department": "Logística"
+    },
+    {
+        "id": 80,
+        "title": "Levantamento de riscos operacionais",
+        "type": "captação de informações",
+        "department": "Operações"
+    },
+    {
+        "id": 81,
+        "title": "Pesquisa de percepção de marca",
+        "type": "captação de informações",
+        "department": "Marketing"
+    },
+    {
+        "id": 82,
+        "title": "Coleta de informações financeiras externas",
+        "type": "captação de informações",
+        "department": "Financeiro"
+    },
+    {
+        "id": 83,
+        "title": "Levantamento de dados jurídicos",
+        "type": "captação de informações",
+        "department": "Jurídico"
+    },
+    {
+        "id": 84,
+        "title": "Pesquisa de inovação",
+        "type": "captação de informações",
+        "department": "Estratégia"
+    },
+    {
+        "id": 85,
+        "title": "Coleta de dados de suporte",
+        "type": "captação de informações",
+        "department": "Suporte"
+    },
+    {
+        "id": 86,
+        "title": "Levantamento de indicadores de RH",
+        "type": "captação de informações",
+        "department": "RH"
+    },
+    {
+        "id": 87,
+        "title": "Pesquisa de satisfação pós-venda",
+        "type": "captação de informações",
+        "department": "Comercial"
+    },
+    {
+        "id": 88,
+        "title": "Coleta de dados de fornecedores",
+        "type": "captação de informações",
+        "department": "Suprimentos"
+    },
+    {
+        "id": 89,
+        "title": "Levantamento de dados estratégicos",
+        "type": "captação de informações",
+        "department": "Estratégia"
+    },
+    {
+        "id": 90,
+        "title": "Pesquisa de benchmarking",
+        "type": "captação de informações",
+        "department": "Estratégia"
+    },
+    {
+        "id": 91,
+        "title": "Sistema integrado de pesquisa e armazenamento",
+        "type": "captação de informações e base de dados",
+        "department": "TI"
+    },
+    {
+        "id": 92,
+        "title": "Coleta e gestão de dados de clientes",
+        "type": "captação de informações e base de dados",
+        "department": "Comercial"
+    },
+    {
+        "id": 93,
+        "title": "Plataforma de análise e armazenamento de mercado",
+        "type": "captação de informações e base de dados",
+        "department": "Marketing"
+    },
+    {
+        "id": 94,
+        "title": "Sistema de coleta e base de dados financeira",
+        "type": "captação de informações e base de dados",
+        "department": "Financeiro"
+    },
+    {
+        "id": 95,
+        "title": "Gestão integrada de dados de RH",
+        "type": "captação de informações e base de dados",
+        "department": "RH"
+    },
+    {
+        "id": 96,
+        "title": "Coleta e armazenamento de dados logísticos",
+        "type": "captação de informações e base de dados",
+        "department": "Logística"
+    },
+    {
+        "id": 97,
+        "title": "Sistema híbrido de dados jurídicos",
+        "type": "captação de informações e base de dados",
+        "department": "Jurídico"
+    },
+    {
+        "id": 98,
+        "title": "Plataforma de inteligência estratégica",
+        "type": "captação de informações e base de dados",
+        "department": "Estratégia"
+    },
+    {
+        "id": 99,
+        "title": "Sistema de dados operacionais integrados",
+        "type": "captação de informações e base de dados",
+        "department": "Operações"
+    },
+    {
+        "id": 100,
+        "title": "Coleta e base de dados de suporte técnico",
+        "type": "captação de informações e base de dados",
+        "department": "Suporte"
+    }
+]

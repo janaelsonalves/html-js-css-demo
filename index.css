@@ -1,0 +1,172 @@
+html,
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    font-family: Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f2f4f8;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+header {
+    width: 100%;
+    background: #1f73b7;
+    color: white;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+button {
+    background: #1f73b7;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #165a96;
+}
+
+.search-bar {
+    height: 20px;
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    border: 1px solid #d9dde3;
+    border-radius: 25px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 10px 10px 40px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+    color: #3d3d3d;
+    font-style: italic;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
+
+.search-icon {
+    position: absolute;
+    left: 10px;
+    font-size: 24px;
+    align-items: center;
+    color: #1f73b7;
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.table-paginated table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+    background: #fff;
+}
+
+.table-paginated th,
+.table-paginated td {
+    padding: 12px 14px;
+    border: 1px solid #d9dde3;
+    text-align: left;
+}
+
+.table-paginated thead {
+    background: #1f73b7;
+    color: #fff;
+}
+
+.sort-button {
+    all: unset;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+    padding: 0;
+}
+
+.sort-button:hover,
+.sort-button:focus-visible {
+    text-decoration: underline;
+    background-color: transparent;
+    outline-offset: 2px;
+    color: #d1d5db;
+}
+
+.sort-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.2em;
+    width: 1.em;
+    height: 1.em;
+}
+
+.table-paginated tbody tr:nth-child(odd) {
+    background: #ccc;
+}
+
+.table-paginated tbody tr:nth-child(even) {
+    background: #fff;
+}
+
+.pagination {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: right;
+    align-items: center;
+}
+
+.pagination button {
+    background: #1f73b7;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pagination button:hover:not(:disabled) {
+    background: #165a96;
+}
+
+.pagination button:disabled {
+    background: #7f9cbf;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.pagination button.active {
+    background: #0f4f82;
+}

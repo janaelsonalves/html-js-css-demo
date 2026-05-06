@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+    </style>
+    <script jquery src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="index.css" />
+    <title>HTML JS CSS Demo</title>
+</head>
+
+<body id="app">
+    <div class="container">
+        <header>
+            <h1>Demo with HTML, JS and CSS</h1>
+        </header>
+        <main>
+            <div class="search-bar">
+                <input type="search" class="search-input" placeholder="Search your dataset..." id="searchInput" />
+                <span class="material-symbols-outlined search-icon">
+                    search
+                </span>
+            </div>
+            <div class="table-paginated" id="tablePaginated"></div>
+        </main>
+    </div>
+
+    <script type="module" src="index.js"></script>
+</body>
+
+</html>
